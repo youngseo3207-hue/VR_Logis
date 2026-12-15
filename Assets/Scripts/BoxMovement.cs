@@ -8,6 +8,7 @@ public class BoxMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 1f;
 
     private XRGrabInteractable grabInteractable;
+    private bool isMoving = true;
     
     private void Start()
     {
@@ -20,8 +21,16 @@ public class BoxMovement : MonoBehaviour
         {
             return;
         }
+
+        if (!isMoving)
+            return;
         
         MoveBox();
+    }
+    
+    public void StopMovement()
+    {
+        isMoving = false;
     }
 
     private void MoveBox()
