@@ -27,6 +27,11 @@ public class BoxMovement : MonoBehaviour
         
         MoveBox();
     }
+    
+    public void StopMovement()
+    {
+        isMoving = false;
+    }
 
     public void StopMovement()
     {
