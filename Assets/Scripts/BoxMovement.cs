@@ -33,11 +33,6 @@ public class BoxMovement : MonoBehaviour
         isMoving = false;
     }
 
-    public void StopMovement()
-    {
-        isMoving = false;
-    }
-
     private void MoveBox()
     {
         transform.position = Vector3.MoveTowards(
